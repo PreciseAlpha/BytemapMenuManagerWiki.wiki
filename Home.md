@@ -8,7 +8,7 @@ Bytemap is a **Gamemaker Studio 2** tool designed to create menu and sub-menus s
 
 ### Disclaimer
 
-Home and Section 2 are complete. Others will follow soon!
+Home and Section 3 are complete. Others will follow soon!
 
 This wiki is made for pre 1.0 - so information might be outdated, but the core functions will stay! Updates will make its best shot at not changing your code. Config files will most likely be the biggest part of updating through as Bytemap grows and uses more functions and variables.
 
